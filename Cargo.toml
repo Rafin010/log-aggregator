@@ -1,0 +1,6 @@
+[package]
+name = "log_aggregator"
+version = "0.1.0"
+edition = "2021"
+description = "Structured log aggregation service"
+license = "MIT"
